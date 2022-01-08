@@ -1,0 +1,1 @@
+![DB Schema - Clickr](https://github.com/sornamvairavan/clickr-app/blob/main/DB%20Schema%20-%20Clickr%20app.png)
