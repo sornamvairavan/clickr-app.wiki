@@ -11,7 +11,7 @@
 - Logged in users can post photos.
 - Logged in users can edit and delete their own photos.
 - Logged in users are given an option to make their photos public or private.
-- All users can view the public photos posted by other users.
+- All users can view the public photos posted by other users in an "Explore" tab.
 
 ## 4. Comments
 - Logged in users can post comments on any photos that are public.
