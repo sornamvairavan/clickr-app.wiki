@@ -1,6 +1,6 @@
 # Welcome to the clickr-app wiki!
 
-Clickr, a Flickr[Flikr](https://www.flickr.com/) clone, is a photo-sharing platform where users upload photos for them and for others to see.
+Clickr, a [Flikr](https://www.flickr.com/) clone, is a photo-sharing app where users can upload photos for them and for others to see.
 
 ## [Features List](https://github.com/sornamvairavan/clickr-app/wiki/Features-List)
 
