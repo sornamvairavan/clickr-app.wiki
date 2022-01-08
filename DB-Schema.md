@@ -10,6 +10,7 @@
 | email          | STRING(256)   | NOT NULL, UNIQUE |
 | hashedPassword | STRING.BINARY | NOT NULL         |
 
+Relationships:
 - `User` hasMany relationship with `Photo`
 - `User` hasMany relationship with `Comment`
 - `User` hasMany relationship with `Like`
@@ -26,6 +27,7 @@
 
 - `userId` references `Users` table
 - `isPublic` has a default value of `true`
+Relationships:
 - `Photo` belongsTo relationship with `User`
 - `Photo` hasMany relationship with `Comment`
 
@@ -40,6 +42,7 @@
 
 - `userId` references `Users` table
 - `photoId` references `Photos` table
+Relationships:
 - `Comment` belongsTo relationship with `User`
 - `Comment` belongsTo relationship with `Photo`
 
@@ -52,5 +55,6 @@
 
 - `userId` references `Users` table
 - `photoId` references `Photos` table
+Relationships:
 - `Like` belongsTo relationship with `User`
 - `Like` belongsTo relationship with `Photo`
