@@ -15,7 +15,7 @@
 
 ## 4. Comments
 - Logged in users can post comments on any photos that are public.
-- Logged in users can edit and delete their own comments.
+- Logged in users can delete their own comments.
 - All users can view comments on all public photos.
 
 ## 5. Likes
