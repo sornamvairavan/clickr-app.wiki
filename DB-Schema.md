@@ -28,6 +28,7 @@
 - `isPublic` has a default value of `true`
 - `Photo` belongsTo relationship with `User`
 - `Photo` hasMany relationship with `Comment`
+- `Photo` hasMany relationship with `Like`
 
 ## Comments
 
