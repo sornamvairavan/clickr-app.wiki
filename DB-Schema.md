@@ -1,4 +1,5 @@
-![DB Schema - Clickr](https://github.com/sornamvairavan/clickr-app/blob/main/wiki-images/DB%20Schema%20-%20Clickr%20app.png)
+<img width="933" alt="DB Schema - Clickr app" src="https://user-images.githubusercontent.com/80495013/149426935-8945f8b5-898b-44c1-8079-fbe1172a2804.png">
+d1-aa6e38420e5a.pn
 
 ## Users 
 
